@@ -1,6 +1,6 @@
 // 미니법정 서비스워커 - 항상 최신 버전을 먼저 시도하고,
 // 오프라인일 때만 캐시된 이전 버전을 보여줍니다. (network-first)
-const CACHE_NAME = 'mini-court-cache-v3-7';
+const CACHE_NAME = 'mini-court-cache-v4-0';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
